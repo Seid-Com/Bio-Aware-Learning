@@ -75,7 +75,7 @@ cd simulation && PYTHONPATH=. pytest tests/ -v   # 112 tests, incl. seed-reprodu
 ```
 ## CI
 GitHub Actions workflow (`.github/workflows/ci.yml`):
-1. **Python Tests** — pytest with coverage + experiment smoke run
+1. **Python Tests** — pytest with coverage + experiment  run
 2. **Docker Build** — image verification (main branch only)
 ## Docker
 ```bash
